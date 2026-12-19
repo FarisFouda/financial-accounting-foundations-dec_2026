@@ -36,3 +36,17 @@ This project is a practical accounting training exercise created while studying 
 - [ProLink_Balance_Sheet_2025.xlsx](ProLink_Balance_Sheet_2025.xlsx) – Opening balance sheet (30 September 2025)
 - [ProLink_Transaction_Worksheet_2026.xlsx](ProLink_Transaction_Worksheet_2026.xlsx) – FY 2026 transaction worksheet
 - [ProLink_Statements_2026.xlsx](ProLink_Statements_2026.xlsx) – Income Statement and comparative Balance Sheet for FY 2026
+
+## Previews
+
+### 2025 Opening Balance Sheet
+![2025 Opening Balance Sheet](previews/balance_sheet_2025.png)
+
+### FY 2026 Transaction Worksheet
+![FY 2026 Transaction Worksheet](previews/transaction_worksheet_2026.png)
+
+### FY 2026 Comparative Balance Sheet
+![FY 2026 Comparative Balance Sheet](previews/balance_sheet_2026.png)
+
+### FY 2026 Income Statement
+![FY 2026 Income Statement](previews/income_statement_2026.png)
